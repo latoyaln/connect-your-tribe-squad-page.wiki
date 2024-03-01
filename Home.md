@@ -19,10 +19,15 @@ Met je team bedenk en schets je verschillende ideeën voor een website voor je s
 Deze repositroy is opgelost als ik:
 
 Een website voor je squad ontworpen en gemaakt met Node en de WHOIS API
+
 De website is online gepubliceerd
+
 Wij hebben gewerkt volgens de verschillende fases van de development-lifecycle en je iteratieve werkwijze is gedocumenteerd in de Wiki
+
 Wij comments in de Node-code hebben geplaatst waarmee de code is uitgelegd
+
 Wij comments in de EJS bestanden hebben geplaatst waarmee een loop en/of andere code is uitgelegd
+
 Wij in de Readme bij 'Kenmerken' uitgelegd hebben wat Node is, wat Express is en wat EJS doet
 
 
