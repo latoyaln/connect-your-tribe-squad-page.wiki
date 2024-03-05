@@ -13,7 +13,7 @@ In deze repository doorloop ik de development lifecycle.
 
 ### De opdracht:
 
-In deze repository los ik het volgende probleem op voor Triple:
+In deze repository los ik het volgende probleem op:
 Met je team bedenk en schets je verschillende ideeën voor een website voor je squad. Met de website wil je op een (interactieve) manier mede-studenten kunnen opzoeken, gegevens bekijken, een student pingen, een vraag kunnen stellen, of iets anders. Alle teamleden werken verschillende ideeën uit met Node en JSON. Daarna kiezen jullie het beste, mooiste of leukste ontwerp.
 
 Deze repositroy is opgelost als ik:
