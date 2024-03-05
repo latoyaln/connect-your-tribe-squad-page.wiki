@@ -1,4 +1,4 @@
-Welcome to the the startup responsive interactieve website wiki!
+Welcome to the squad page wiki!
 
 ## Navigatie
 
